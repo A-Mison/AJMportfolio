@@ -88,28 +88,28 @@ export const SITE_CONFIG = {
   studioImage: '/src/assets/images/hero_editing_suite_1796368475238.jpg',
   contact: {
     name: 'Allen Mison',
-    email: 'allenmison@email.com',
+    email: 'obliteratedimagination@gmail.com',
   },
   socials: [
     {
       label: 'Facebook',
       handle: 'Facebook / Professional Page',
-      href: 'https://www.facebook.com/',
+      href: 'https://www.facebook.com/allen.mison.7',
     },
     {
       label: 'Instagram',
       handle: 'Instagram / Creative Works',
-      href: 'https://www.instagram.com/',
+      href: 'https://www.instagram.com/allen_visualz/',
     },
     {
-      label: 'YouTube',
-      handle: 'YouTube Channel',
-      href: 'https://www.youtube.com/',
+      label: 'OnlineJobs.ph',
+      handle: 'OnlineJobs.ph / Job Seeker Profile',
+      href: 'https://v2.onlinejobs.ph/jobseekers/info/4846986',
     },
     {
       label: 'LinkedIn',
       handle: 'LinkedIn Profile',
-      href: 'https://www.linkedin.com/',
+      href: 'https://www.linkedin.com/in/allen-j-mison-aa824b3a6/',
     },
   ],
 };
