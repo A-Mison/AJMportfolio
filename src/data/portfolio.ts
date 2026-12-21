@@ -84,8 +84,8 @@ export const SITE_CONFIG = {
   brandName: 'Allen Mison',
   roleTitle: 'Video Editor & Visual Storyteller',
   availabilityText: 'Available for freelance projects',
-  profileImage: '/src/assets/images/profile.png',
-  studioImage: '/src/assets/images/hero_editing_suite_1796368475238.jpg',
+  profileImage: '/src/assets/images/profile.jpg',
+  studioImage: '/src/assets/images/editing.jpg',
   contact: {
     name: 'Allen Mison',
     email: 'obliteratedimagination@gmail.com',
